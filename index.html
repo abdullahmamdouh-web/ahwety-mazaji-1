@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قهوتي مزاجي | Ahwety Mazaji — قهوة مختصة ومنيو كامل</title>
+  <meta name="description" content="قهوتي مزاجي: قهوة مختصة، مشروبات ساخنة وباردة، حلويات وفطار. اطلب الآن واتساب أو احجز طاولتك.">
+  <meta property="og:title" content="قهوتي مزاجي — القهوة اللي بتظبط مزاجك">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1a0f0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700;800&family=Fraunces:ital,wght@1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"قهوتي مزاجي","servesCuisine":"Coffee","telephone":"01040881709","priceRange":"EGP"}
+  </script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <!-- ===== الهيدر ===== -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo"><span class="logo-mark">ق</span><span>قهوتي <b>مزاجي</b></span></a>
+    <nav class="links" id="links">
+      <a href="#story">قصتنا</a>
+      <a href="#menu">المنيو</a>
+      <a href="#beans">الحبوب</a>
+      <a href="#offers">العروض</a>
+      <a href="#book">احجز</a>
+      <a href="#branches">الفروع</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="تبديل الوضع">◐</button>
+      <button class="cart-btn" id="cartBtn" aria-label="السلة">السلة <span id="cartCount">0</span></button>
+      <button class="burger" id="burger" aria-label="القائمة"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Specialty Coffee · منذ <span id="since"></span></p>
+        <h1>قهوتك<br><em>على مزاجك</em></h1>
+        <p class="lead" id="tagline"></p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary">اطلب الآن</a>
+          <a href="#story" class="btn btn-ghost">اعرف قصتنا</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>+٥٠</b><span>صنف في المنيو</span></div>
+          <div><b>٤</b><span>أنواع بن مختص</span></div>
+          <div><b>٧/٧</b><span>فاتحين كل يوم</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="arch"><img id="heroImg" alt="صورة فوتوغرافية احترافية لفنجان قهوة" data-parallax="0.08"></div>
+        <svg class="steam" viewBox="0 0 120 160" aria-hidden="true">
+          <path d="M30 150 C10 120 50 100 30 70 C15 45 45 30 35 5"/>
+          <path d="M60 150 C40 118 80 98 60 66 C45 40 75 25 65 0"/>
+          <path d="M90 150 C70 120 110 100 90 72 C75 48 105 32 95 8"/>
+        </svg>
+        <div class="badge-rot" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+            <text><textPath href="#circ">طازة · محمّصة · مظبوطة · على مزاجك · </textPath></text></svg>
+          <span>ق</span>
+        </div>
+        <div class="float-card"><small>الأكثر طلباً</small><b>سبانش لاتيه</b></div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div><span>إسبريسو</span><span>•</span><span>كولد برو</span><span>•</span><span>V60</span><span>•</span><span>كرواسون</span><span>•</span><span>براونيز</span><span>•</span><span>إسبريسو</span><span>•</span><span>كولد برو</span><span>•</span><span>V60</span><span>•</span><span>كرواسون</span><span>•</span><span>براونيز</span><span>•</span></div></div>
+
+    <!-- ===== قصتنا ===== -->
+    <section class="story" id="story">
+      <div class="story-img reveal"><img id="storyImg" alt="حبوب قهوة محمصة" loading="lazy"><div class="story-tag">تحميص يومي</div></div>
+      <div class="story-text reveal">
+        <p class="eyebrow">قصتنا</p>
+        <h2>مش مجرد كوب.. <em>ده مزاج</em></h2>
+        <p>بدأت <b>قهوتي مزاجي</b> من فكرة بسيطة: إن كل واحد له مزاج مختلف مع القهوة، ولازم يلاقي كوبه بالظبط. بنختار البن بنفسنا من أحسن المزارع، ونحمّصه على درجات مختلفة، ونحضّره بإيد باريستا بيحب شغله.</p>
+        <ul class="pillars">
+          <li><b>بن مختص</b> مختار حبة حبة</li>
+          <li><b>تحميص طازة</b> على فترات قصيرة</li>
+          <li><b>مكان دافي</b> تقعد فيه براحتك</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== الأكثر مبيعاً ===== -->
+    <section class="best" id="best">
+      <div class="sec-head"><p class="eyebrow">اختيار الناس</p><h2>الأكثر <em>طلباً</em></h2></div>
+      <div class="slider" id="slider"></div>
+    </section>
+
+    <!-- ===== المنيو ===== -->
+    <section class="menu" id="menu">
+      <div class="sec-head"><p class="eyebrow">المنيو الكامل</p><h2>اختار <em>مزاجك</em></h2></div>
+      <div class="menu-tools">
+        <input type="search" id="search" placeholder="ابحث عن مشروب أو أكلة..." aria-label="بحث">
+        <div class="filters">
+          <button class="chip" data-tag="veg">Vegan</button>
+          <button class="chip" data-tag="sf">Sugar-Free</button>
+          <button class="chip" data-tag="top">الأكثر طلباً</button>
+          <button class="chip" data-tag="new">جديد</button>
+        </div>
+      </div>
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="grid" id="menuGrid"></div>
+      <p class="empty" id="empty" hidden>مفيش نتايج.. جرّب كلمة تانية 🙂</p>
+    </section>
+
+    <!-- ===== الحبوب ===== -->
+    <section class="beans" id="beans">
+      <div class="sec-head"><p class="eyebrow">خد القهوة معاك</p><h2>حبوب <em>البيت</em></h2></div>
+      <div class="beans-grid" id="beansGrid"></div>
+    </section>
+
+    <!-- ===== المعرض ===== -->
+    <section class="gallery" id="gallery">
+      <div class="sec-head"><p class="eyebrow">من جوّه الكافيه</p><h2>لقطات <em>من المكان</em></h2></div>
+      <div class="mosaic" id="mosaic"></div>
+    </section>
+
+    <!-- ===== العروض ===== -->
+    <section class="offers" id="offers">
+      <div class="sec-head"><p class="eyebrow">وفّر أكتر</p><h2>عروض <em>وباكدجات</em></h2></div>
+      <div class="offers-grid" id="offersGrid"></div>
+    </section>
+
+    <!-- ===== الآراء ===== -->
+    <section class="reviews" id="reviews">
+      <div class="sec-head"><p class="eyebrow">قالوا عننا</p><h2>آراء <em>العملاء</em></h2></div>
+      <div class="rev-grid" id="revGrid"></div>
+    </section>
+
+    <!-- ===== الحجز ===== -->
+    <section class="book" id="book">
+      <div class="book-box">
+        <div class="book-info">
+          <p class="eyebrow">احجز مكانك</p>
+          <h2>طاولتك <em>مستنياك</em></h2>
+          <p>املا البيانات وهنبعتلنا الحجز على واتساب علطول، وهنأكدلك في أقرب وقت.</p>
+        </div>
+        <form id="bookForm" class="form" novalidate>
+          <label>الاسم<input name="name" required placeholder="اسمك"></label>
+          <label>رقم الموبايل<input name="phone" required inputmode="tel" placeholder="01xxxxxxxxx"></label>
+          <div class="row2">
+            <label>التاريخ<input type="date" name="date" required></label>
+            <label>الوقت<input type="time" name="time" required></label>
+          </div>
+          <div class="row2">
+            <label>عدد الأفراد<select name="guests"></select></label>
+            <label>الفرع<select name="branch" id="branchSel"></select></label>
+          </div>
+          <label>ملاحظات<textarea name="note" rows="2" placeholder="مناسبة خاصة؟ ركن معين؟"></textarea></label>
+          <button class="btn btn-primary" type="submit">أرسل الحجز واتساب</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== الفروع ===== -->
+    <section class="branches" id="branches">
+      <div class="sec-head"><p class="eyebrow">تعالى زورنا</p><h2>فروعنا <em>وخريطتنا</em></h2></div>
+      <div class="branch-wrap">
+        <div class="branch-list" id="branchList"></div>
+        <div class="map"><iframe id="mapFrame" title="خريطة الفرع" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="footer" id="contact">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark">ق</span><span>قهوتي <b>مزاجي</b></span></a>
+        <p class="muted">القهوة اللي بتظبط مزاجك.</p>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <p><a id="phoneLink"></a></p>
+        <p class="muted" id="hoursTxt"></p>
+      </div>
+      <div>
+        <h4>تابعنا</h4>
+        <p class="socials"><a id="ig" target="_blank" rel="noopener">إنستجرام</a><a id="fb" target="_blank" rel="noopener">فيسبوك</a><a id="tt" target="_blank" rel="noopener">تيك توك</a></p>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> قهوتي مزاجي — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="واتساب">واتساب</a>
+
+  <!-- ===== نافذة تفاصيل الصنف ===== -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button class="close" data-close aria-label="إغلاق">✕</button>
+      <div class="m-img"><img id="mImg" alt=""></div>
+      <div class="m-body" id="mBody"></div>
+    </div>
+  </div>
+
+  <!-- ===== السلة ===== -->
+  <aside class="drawer" id="drawer" aria-label="السلة">
+    <div class="drawer-head"><h3>سلتك</h3><button class="close" data-close-cart aria-label="إغلاق">✕</button></div>
+    <div class="drawer-items" id="cartItems"></div>
+    <div class="drawer-foot">
+      <label>اسمك<input id="cName" placeholder="الاسم"></label>
+      <label>العنوان / رقم الطاولة<input id="cAddr" placeholder="العنوان أو رقم الطاولة"></label>
+      <div class="total"><span>الإجمالي</span><b id="cartTotal">0</b></div>
+      <button class="btn btn-primary" id="checkout">أرسل الطلب واتساب</button>
+      <button class="btn btn-ghost" id="clearCart">إفراغ السلة</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay" hidden></div>
+
+  <script src="data/config.js"></script>
+  <script src="data/menu.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
